@@ -22,11 +22,9 @@ My dotfiles, wallpapers, system details and custom cursor.
 **Check out .config README.md for setup help and dependency details**
 
 ## Install the cursor
-    cp -r Cursor/Hariyama ~/.local/share/icons/
-    
-**If that doesn't work**
+    cd Cursor
+    cp -r Hariyama ~/.icons/
 
-    cp -r Cursor/Hariyama ~/.icons/
 
 ## Licensing & credits
 Configs and the Hariyama cursor are released under the MIT License.
