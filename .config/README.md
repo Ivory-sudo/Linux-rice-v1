@@ -23,6 +23,9 @@ Before Installing backup your current .config
 git clone https://github.com/Ivory-sudo/Linux-rice-v1.git
 cd Linux-rice-v1
 cp -r .config/* ~/.config/
+```
+**Install ZSH and Power10k then:**
+```
 cp .zshrc .p10k.zsh ~/
 ```
 
