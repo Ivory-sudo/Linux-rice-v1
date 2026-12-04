@@ -15,8 +15,6 @@ Zsh - Shell
 
 ## Installation
 
-Before Installing backup your current .config
-
 > Back up your existing configs first: `cp -r ~/.config ~/.config.bak`
 
 ```
